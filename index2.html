@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio y Galería | Dave Zaga Studio</title>
+    <link rel="stylesheet" href="diseño2.css">
+</head>
+<body>
+
+    <!-- Encabezado con botón de regreso -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">◆</span> Dave <span>Zaga</span>
+            </a>
+            <a href="index.html" class="btn-back">← Volver al inicio</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Cabecera de la Galería -->
+        <section class="gallery-hero">
+            <div class="container">
+                <span class="badge">Obras y Proyectos</span>
+                <h1>Galería Multimedia</h1>
+                <p>Una selección de ilustraciones, diseño de personajes, identidad de marca, bocetos y animación.</p>
+            </div>
+        </section>
+
+        <!-- Cuadrícula de Proyectos -->
+        <section class="gallery-section">
+            <div class="container">
+                <div class="gallery-grid" id="gallery-grid">
+                    
+                    <!-- Proyecto 1: Diseño de Personajes -->
+                    <article class="gallery-item" data-category="personajes">
+                        <div class="img-wrapper">
+                            <img src= "boceto personaje.jpeg" alt="Diseño de Personaje Original">
+                            <div class="overlay">
+                                <span class="category-tag">Personajes</span>
+                                <h3>Concept Art de Personaje</h3>
+                                <p>Ilustración digital y hoja de expresión en Photoshop e Illustrator.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Proyecto 2: Ilustración -->
+                    <article class="gallery-item" data-category="ilustracion">
+                        <div class="img-wrapper">
+                            <img src="monje dave.jpeg" alt="Ilustración Editorial">
+                            <div class="overlay">
+                                <span class="category-tag">Ilustración</span>
+                                <h3>Escena Narrativa</h3>
+                                <p>Composición de luz, atmósfera y color digital.</p>
+                            </div>
+                        </div>
+                    </article>
+
+<!-- Proyecto 3: Animación -->
+<article class="gallery-item" data-category="animacion">
+                        <div class="img-wrapper">
+                            <img src="letra trazado.gif" alt="Animación 2D">
+                            <div class="overlay">
+                                <span class="category-tag">Animación 2D/3D</span>
+                                <h3>Reel de Motion Graphics</h3>
+                                <p>Animación cuadro a cuadro y composición en Animate y After Effects.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Proyecto 4: Diseño de Marca -->
+                    <article class="gallery-item" data-category="marca">
+                        <div class="img-wrapper">
+                            <img src="logo daveguia_page-0001.jpg" alt="Manual de Identidad">
+                            <div class="overlay">
+                                <span class="category-tag">Diseño de Marca</span>
+                                <h3>Identidad Visual Corporativa</h3>
+                                <p>Logotipo, tipografía y aplicaciones gráficas en Illustrator.</p>
+                        </div>
+                    </article>
+
+                    <!-- Proyecto 5: Sketchbook -->
+                    <article class="gallery-item" data-category="sketchbook">
+                        <div class="img-wrapper">
+                            <img src="plantilla storyboard 6 cuadros jalea y pan_page-0001.jpg" alt="Bocetos a lápiz y tinta">
+                            <div class="overlay">
+                                <span class="category-tag">Sketchbook</span>
+                                <h3>Estudios de Anatomía y Pose</h3>
+                                <p>Exploración rápida y bocetaje tradicional/digital.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal / Lightbox para vista ampliada -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <span class="close-lightbox" id="close-lightbox">&times;</span>
+            <img src="" alt="Vista previa" id="lightbox-img">
+            <div class="lightbox-info">
+                <h2 id="lightbox-title">Título de la obra</h2>
+                <p id="lightbox-desc">Descripción detallada del proyecto.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Dave Zaga Studio. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="portafolio.js"></script>
+</body>
+</html>
